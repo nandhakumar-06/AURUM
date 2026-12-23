@@ -1,15 +1,14 @@
 {
-  "generated_at": "2026-12-22T08:37:26.454769",
+  "generated_at": "2026-12-23T08:31:18.039431",
   "currency": "INR",
   "metals": {
     "gold": {
       "ticker": "GC=F",
-      "current_price": 300103.1,
+      "current_price": 300451.69,
       "model": "LSTM (60-day lookback)",
-      "rmse": 12283.6,
-      "mape_percent": 2.53,
+      "rmse": 11955.61,
+      "mape_percent": 2.49,
       "history": [
-        314013.9,
         314138.4,
         315159.31,
         315549.4,
@@ -21,47 +20,47 @@
         309971.81,
         305265.69,
         301779.69,
-        300103.1
+        299405.9,
+        300451.69
       ],
       "forecast": [
         {
-          "date": "2026-12-23",
-          "predicted_price": 305953.77
-        },
-        {
           "date": "2026-12-24",
-          "predicted_price": 305477.35
+          "predicted_price": 307138.18
         },
         {
           "date": "2026-12-25",
-          "predicted_price": 305064.84
+          "predicted_price": 306645.16
         },
         {
           "date": "2026-12-28",
-          "predicted_price": 304700.47
+          "predicted_price": 306282.45
         },
         {
           "date": "2026-12-29",
-          "predicted_price": 304372.62
+          "predicted_price": 306020.17
         },
         {
           "date": "2026-12-30",
-          "predicted_price": 304071.33
+          "predicted_price": 305834.25
         },
         {
           "date": "2026-12-31",
-          "predicted_price": 303789.13
+          "predicted_price": 305705.6
+        },
+        {
+          "date": "2027-01-01",
+          "predicted_price": 305617.62
         }
       ]
     },
     "silver": {
       "ticker": "SI=F",
-      "current_price": 3437.86,
+      "current_price": 3438.69,
       "model": "LSTM (60-day lookback)",
-      "rmse": 260.72,
-      "mape_percent": 4.7,
+      "rmse": 164.34,
+      "mape_percent": 2.95,
       "history": [
-        3791.69,
         3704.62,
         3728.69,
         3773.76,
@@ -73,36 +72,37 @@
         3595.73,
         3547.92,
         3479.77,
-        3437.86
+        3401.09,
+        3438.69
       ],
       "forecast": [
         {
-          "date": "2026-12-23",
-          "predicted_price": 3584.77
-        },
-        {
           "date": "2026-12-24",
-          "predicted_price": 3573.98
+          "predicted_price": 3508.41
         },
         {
           "date": "2026-12-25",
-          "predicted_price": 3566.51
+          "predicted_price": 3507.58
         },
         {
           "date": "2026-12-28",
-          "predicted_price": 3561.53
+          "predicted_price": 3515.88
         },
         {
           "date": "2026-12-29",
-          "predicted_price": 3559.04
+          "predicted_price": 3528.33
         },
         {
           "date": "2026-12-30",
-          "predicted_price": 3557.38
+          "predicted_price": 3542.44
         },
         {
           "date": "2026-12-31",
           "predicted_price": 3557.38
+        },
+        {
+          "date": "2027-01-01",
+          "predicted_price": 3572.32
         }
       ]
     }
